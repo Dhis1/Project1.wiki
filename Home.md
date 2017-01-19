@@ -4,6 +4,6 @@ I am learning Python. This will be my first major project. I am currently trying
 
 Current Project Goals
 
-Accepts user input
-Retrieves data
+Accepts user input  
+Retrieves data  
 Presents info in an appealing way
